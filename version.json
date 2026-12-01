@@ -1,20 +1,20 @@
 ﻿{
   "version": "1.3.1",
   "download_url": "https://github.com/Thuantran520/RMD-Releases/raw/main/RMD-Setup.exe",
-  "name": "RMD Remote Desktop v1.3.1 (Build #13104 - Remote Play 240 FPS/150 Mbps, Fix H.265 & Đa Màn Hình, Mobile Audio + Xoay Ngang 0px & OCR 1080p Nguyên Bản)",
+  "name": "RMD Remote Desktop v1.3.1 (Build #13105 - Dịch Game Studio 4 Không Gian, Khởi Động Cinematic, Trang Chủ Toàn Màn Hình & Fix H.265/Con Trỏ)",
   "installer_name": "RMD-Setup.exe",
-  "release_date": "2026-11-30",
+  "release_date": "2026-12-01",
   "changelog": [
-    "Nâng cấp Remote Play chuẩn PS5/Steam: mở khóa tối đa 240 FPS & 150 Mbps (chất lượng Turbo JPEG 96-97 4:4:4), sửa triệt để lỗi đơ H.265/HEVC (nâng Level 5.1, IDR định kỳ -g 60, tự hạ Turbo JPEG khi máy không hỗ trợ), thêm WaveLoader che mượt khi đổi giao thức và bỏ ép 900p / bỏ filter gây răng cưa khi nhìn xa trên WebView.",
-    "Hoàn thiện đa màn hình, con trỏ & quyền chủ máy: vẽ con trỏ Host sắc nét 240fps trên PC Client, ẩn con trỏ khi tắt quyền chuột hoặc khi chuột ở màn hình khác, sửa dứt điểm điều khiển chuột trên Màn 2, và ưu tiên tối cao cho chuột/bàn phím vật lý của chủ máy Host.",
-    "Nâng cấp bản Mobile & Mạng độc quyền: sửa lệch chuột 0px khi xoay ngang trên điện thoại 20:9/21:9, tích hợp phát âm thanh trực tiếp WebAudio PCM16 + nút Tắt/Bật âm nhanh 1 chạm, xếp ưu tiên Host trực tiếp -> Chuyển tiếp -> Tailscale dự phòng cuối cùng, thêm khung Địa chỉ Tailscale & nút Test 1 máy ngay trong app Desktop.",
-    "Nâng cấp Dịch Game độc lập & chính xác: gửi ảnh RAW 1:1 (1920px) trực tiếp cho PP-OCRv4, bỏ đọng chữ cũ 6.5s xuống 0.75s, chống dính khoảng trắng OCR, thêm Circuit Breaker tự chuyển Windows WinRT OCR & chế độ từ điển cục bộ 127k khi mất mạng."
+    "Thiết kế mới hoàn toàn giao diện Dịch Game Studio: chia 4 không gian làm việc tách biệt (Dịch & overlay, Âm thanh & giọng đọc, Kho từ điển, Hồ sơ game & AI), mở rộng toàn màn hình và tách riêng thẻ Dịch giọng nói trong game về đúng chế độ Giọng nói (Audio).",
+    "Chuyển động khởi động cinematic mới (RMD — Khởi động cinematic 60fps GPU) thay thế hiệu ứng mở app cũ, kèm sửa triệt để lỗi chặn click sau khi kết thúc màn hình khởi động.",
+    "Mở rộng toàn màn hình cho Trang chủ (6 thẻ Truy cập nhanh cân đối 1 hàng trên màn rộng), gỡ bỏ thanh cuộn lơ lửng thừa và tối ưu bố cục full screen.",
+    "Hoàn thiện Remote Play: luôn hiển thị con trỏ chuột hệ điều hành thật (không còn biến mất khi khóa chuột/bàn phím), sửa dứt điểm lỗi lag/đơ HEVC H.265 khi đổi giao thức với chuẩn Annex-B (hev1 + AUD), tự rơi mượt về Turbo JPEG 4:4:4 khi NVENC khởi tạo hoặc WebView2 không hỗ trợ."
   ],
   "roadmap": [
-    "v1.3.1: Remote Play 240 FPS/150 Mbps, Fix H.265 & Đa Màn Hình, Mobile Audio & Xoay Ngang 0px, OCR 1080p Nguyên Bản & Cách ly lỗi độc lập",
+    "v1.3.1: Dịch Game Studio 4 Không Gian, Khởi Động Cinematic, Remote Play 240 FPS/150 Mbps & Fix H.265/Con Trỏ",
     "v1.3.5: Màn hình ảo động (Virtual Display) khớp độ phân giải thiết bị khách & Adaptive Bitrate thông minh",
     "v1.4.0: Đồng bộ danh bạ thiết bị E2EE & tối ưu ứng dụng di động"
   ],
-  "build_code": 13104,
-  "sha256": "0f6ff3ebc5881bf4daada5c96d0a58d3ef579e1b24fd2f27848cd779ae3a58f9"
+  "build_code": 13105,
+  "sha256": "f7e13f2c463ab9c93e418ae3f07b105b5a727393c6bfad5c2184be7126bdee4f"
 }

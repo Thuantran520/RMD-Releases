@@ -1,20 +1,21 @@
 ﻿{
   "version": "1.3.1",
   "download_url": "https://github.com/Thuantran520/RMD-Releases/raw/main/RMD-Setup.exe",
-  "name": "RMD Remote Desktop v1.3.1 (Build #13105 - Dịch Game Studio 4 Không Gian, Khởi Động Cinematic, Trang Chủ Toàn Màn Hình & Fix H.265/Con Trỏ)",
+  "name": "RMD Remote Desktop v1.3.1 (Build #13106 - Nâng Cấp Giao Diện Obsidian & Đường Truyền, Ẩn Cửa Sổ CMD, Sửa & Làm Mới Tailscale, Khóa Cuộn Loading & HUD Stream)",
   "installer_name": "RMD-Setup.exe",
   "release_date": "2026-12-01",
   "changelog": [
-    "Thiết kế mới hoàn toàn giao diện Dịch Game Studio: chia 4 không gian làm việc tách biệt (Dịch & overlay, Âm thanh & giọng đọc, Kho từ điển, Hồ sơ game & AI), mở rộng toàn màn hình và tách riêng thẻ Dịch giọng nói trong game về đúng chế độ Giọng nói (Audio).",
-    "Chuyển động khởi động cinematic mới (RMD — Khởi động cinematic 60fps GPU) thay thế hiệu ứng mở app cũ, kèm sửa triệt để lỗi chặn click sau khi kết thúc màn hình khởi động.",
-    "Mở rộng toàn màn hình cho Trang chủ (6 thẻ Truy cập nhanh cân đối 1 hàng trên màn rộng), gỡ bỏ thanh cuộn lơ lửng thừa và tối ưu bố cục full screen.",
-    "Hoàn thiện Remote Play: luôn hiển thị con trỏ chuột hệ điều hành thật (không còn biến mất khi khóa chuột/bàn phím), sửa dứt điểm lỗi lag/đơ HEVC H.265 khi đổi giao thức với chuẩn Annex-B (hev1 + AUD), tự rơi mượt về Turbo JPEG 4:4:4 khi NVENC khởi tạo hoặc WebView2 không hỗ trợ."
+    "Nâng cấp toàn diện giao diện Obsidian mở rộng toàn màn hình, đồng bộ duy nhất 1 nguồn số phiên bản (version.json) xuyên suốt giao diện, hộp thoại Trợ giúp, màn hình khởi động và Rust backend.",
+    "Nâng cấp chất lượng & độ ổn định đường truyền Remote Play: bộ điều tiết TokenBucketPacer 40–150 Mbps, tự động kết nối lại 6 lần không mất phiên, phát hiện luồng treo 6.5s, lưu đệm VPS/SPS/PPS cho H.265 và ổn định đồng bộ âm thanh.",
+    "Loại bỏ hoàn toàn hiện tượng chớp cửa sổ CMD/PowerShell khi khởi động và chạy nền bằng cờ CREATE_NO_WINDOW.",
+    "Sửa lỗi nhận diện Tailscale (tự tìm đường dẫn cài đặt chuẩn + kiểm tra trạng thái thực), bổ sung nút Làm mới kiểm tra lại tức thì và tự động đồng bộ nền mỗi 15 giây.",
+    "Khóa cuộn trang trên mọi dịch vụ khi đang hiển thị màn hình loading chuyển tab, đồng thời sửa lỗi xuống dòng thanh HUD điều khiển phía trên màn hình stream và gỡ bỏ badge thông số trùng lặp."
   ],
   "roadmap": [
     "v1.3.1: Dịch Game Studio 4 Không Gian, Khởi Động Cinematic, Remote Play 240 FPS/150 Mbps & Fix H.265/Con Trỏ",
     "v1.3.5: Màn hình ảo động (Virtual Display) khớp độ phân giải thiết bị khách & Adaptive Bitrate thông minh",
     "v1.4.0: Đồng bộ danh bạ thiết bị E2EE & tối ưu ứng dụng di động"
   ],
-  "build_code": 13105,
-  "sha256": "f7e13f2c463ab9c93e418ae3f07b105b5a727393c6bfad5c2184be7126bdee4f"
+  "build_code": 13106,
+  "sha256": "ab54a901967c8c00c7ea10f229a07bf370ae23dcc2238e6cf8a4fa64850b647b"
 }

@@ -1,21 +1,20 @@
-﻿{
-  "version": "1.3.1",
+{
+  "version": "1.3.2",
   "download_url": "https://github.com/Thuantran520/RMD-Releases/raw/main/RMD-Setup.exe",
-  "name": "RMD Remote Desktop v1.3.1 (Build #13106 - Nâng Cấp Giao Diện Obsidian & Đường Truyền, Ẩn Cửa Sổ CMD, Sửa & Làm Mới Tailscale, Khóa Cuộn Loading & HUD Stream)",
+  "name": "RMD Remote Desktop v1.3.2 (Build #13200 - Color Studio & Kết nối TV Tự Áp Màu, Dọn Dẹp & Sức Khỏe NVMe/Bảo Mật, Book Studio BETA Siêu Tốc & Báo Cáo Tiểu Luận BETA)",
   "installer_name": "RMD-Setup.exe",
-  "release_date": "2026-12-01",
+  "release_date": "2026-12-06",
   "changelog": [
-    "Nâng cấp toàn diện giao diện Obsidian mở rộng toàn màn hình, đồng bộ duy nhất 1 nguồn số phiên bản (version.json) xuyên suốt giao diện, hộp thoại Trợ giúp, màn hình khởi động và Rust backend.",
-    "Nâng cấp chất lượng & độ ổn định đường truyền Remote Play: bộ điều tiết TokenBucketPacer 40–150 Mbps, tự động kết nối lại 6 lần không mất phiên, phát hiện luồng treo 6.5s, lưu đệm VPS/SPS/PPS cho H.265 và ổn định đồng bộ âm thanh.",
-    "Loại bỏ hoàn toàn hiện tượng chớp cửa sổ CMD/PowerShell khi khởi động và chạy nền bằng cờ CREATE_NO_WINDOW.",
-    "Sửa lỗi nhận diện Tailscale (tự tìm đường dẫn cài đặt chuẩn + kiểm tra trạng thái thực), bổ sung nút Làm mới kiểm tra lại tức thì và tự động đồng bộ nền mỗi 15 giây.",
-    "Khóa cuộn trang trên mọi dịch vụ khi đang hiển thị màn hình loading chuyển tab, đồng thời sửa lỗi xuống dòng thanh HUD điều khiển phía trên màn hình stream và gỡ bỏ badge thông số trùng lặp."
+    "Ra mắt Color Studio chuẩn đồ họa & giải trí: cân màu LUT 16-bit trực tiếp, xuất/cài file .ICC an toàn không đơ Windows, 8 cấu hình chuẩn (sRGB, CMYK, Vivid, Game FPS, RPG, Cinema, Ban đêm), Cân tự động bằng Camera và Kết nối Smart TV (phát mẫu 4K qua Wi-Fi + Tự động áp màu trực tiếp lên LG webOS / Android TV / HDMI & Win+K).",
+    "Ra mắt Trung tâm Dọn dẹp & Quét máy: dọn rác hệ thống & RAM, tìm tệp lớn, kiểm tra Bảo mật/Crack/Cổng mạng ẩn, dọn rác dự án Dev, đọc S.M.A.R.T. & NVMe chuẩn Win32 (Nhiệt độ, TBW, tuổi thọ) + giám sát tiến trình ghi đĩa (100% chỉ đọc an toàn).",
+    "Ra mắt Báo cáo & Tiểu luận Studio (BETA): nhập/xuất .docx chuẩn học thuật, kiểm tra & đồng bộ mục lục tự động, rà lỗi chính tả VN/EN và xem trước khổ giấy A4.",
+    "Nâng cấp Book Studio (BETA): Quét lật trang siêu tốc trên điện thoại với khung chuẩn tỷ lệ sách thật (object-fit: contain), trình đọc sách di động kiểu Kindle, 5 nhóm ký tự đặc biệt văn học/tiểu thuyết/toán học, tách dòng dài thông minh cho VietOCR giúp hết cụt chữ cuối dòng và Đối chiếu ảnh gốc AI."
   ],
   "roadmap": [
-    "v1.3.1: Dịch Game Studio 4 Không Gian, Khởi Động Cinematic, Remote Play 240 FPS/150 Mbps & Fix H.265/Con Trỏ",
+    "v1.3.2: Color Studio + Smart TV Auto-Apply, System Cleaner + NVMe S.M.A.R.T., Report Studio (BETA) & Book Studio (BETA)",
     "v1.3.5: Màn hình ảo động (Virtual Display) khớp độ phân giải thiết bị khách & Adaptive Bitrate thông minh",
     "v1.4.0: Đồng bộ danh bạ thiết bị E2EE & tối ưu ứng dụng di động"
   ],
-  "build_code": 13106,
-  "sha256": "ab54a901967c8c00c7ea10f229a07bf370ae23dcc2238e6cf8a4fa64850b647b"
+  "build_code": 13200,
+  "sha256": "62805ddb74122d1526a579fde30c7b710406119a6a519f1fc25c083e34a8458b"
 }

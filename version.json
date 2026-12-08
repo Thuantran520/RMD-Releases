@@ -1,20 +1,20 @@
 {
-  "version": "1.3.2",
-  "download_url": "https://github.com/Thuantran520/RMD-Releases/raw/main/RMD-Setup.exe",
-  "name": "RMD Remote Desktop v1.3.2 (Build #13200 - Color Studio & Kết nối TV Tự Áp Màu, Dọn Dẹp & Sức Khỏe NVMe/Bảo Mật, Book Studio BETA Siêu Tốc & Báo Cáo Tiểu Luận BETA)",
-  "installer_name": "RMD-Setup.exe",
-  "release_date": "2026-12-06",
-  "changelog": [
-    "Ra mắt Color Studio chuẩn đồ họa & giải trí: cân màu LUT 16-bit trực tiếp, xuất/cài file .ICC an toàn không đơ Windows, 8 cấu hình chuẩn (sRGB, CMYK, Vivid, Game FPS, RPG, Cinema, Ban đêm), Cân tự động bằng Camera và Kết nối Smart TV (phát mẫu 4K qua Wi-Fi + Tự động áp màu trực tiếp lên LG webOS / Android TV / HDMI & Win+K).",
-    "Ra mắt Trung tâm Dọn dẹp & Quét máy: dọn rác hệ thống & RAM, tìm tệp lớn, kiểm tra Bảo mật/Crack/Cổng mạng ẩn, dọn rác dự án Dev, đọc S.M.A.R.T. & NVMe chuẩn Win32 (Nhiệt độ, TBW, tuổi thọ) + giám sát tiến trình ghi đĩa (100% chỉ đọc an toàn).",
-    "Ra mắt Báo cáo & Tiểu luận Studio (BETA): nhập/xuất .docx chuẩn học thuật, kiểm tra & đồng bộ mục lục tự động, rà lỗi chính tả VN/EN và xem trước khổ giấy A4.",
-    "Nâng cấp Book Studio (BETA): Quét lật trang siêu tốc trên điện thoại với khung chuẩn tỷ lệ sách thật (object-fit: contain), trình đọc sách di động kiểu Kindle, 5 nhóm ký tự đặc biệt văn học/tiểu thuyết/toán học, tách dòng dài thông minh cho VietOCR giúp hết cụt chữ cuối dòng và Đối chiếu ảnh gốc AI."
-  ],
-  "roadmap": [
-    "v1.3.2: Color Studio + Smart TV Auto-Apply, System Cleaner + NVMe S.M.A.R.T., Report Studio (BETA) & Book Studio (BETA)",
-    "v1.3.5: Màn hình ảo động (Virtual Display) khớp độ phân giải thiết bị khách & Adaptive Bitrate thông minh",
-    "v1.4.0: Đồng bộ danh bạ thiết bị E2EE & tối ưu ứng dụng di động"
-  ],
-  "build_code": 13200,
-  "sha256": "62805ddb74122d1526a579fde30c7b710406119a6a519f1fc25c083e34a8458b"
+    "version":  "1.3.2",
+    "download_url":  "https://github.com/Thuantran520/RMD-Releases/raw/main/RMD-Setup.exe",
+    "name":  "RMD Remote Desktop v1.3.2 (Build #13201 - Ký số Authenticode RMD.exe \u0026 rmd-engine.exe, Lọc chuẩn chứng chỉ MSIX/WindowsApps, Color Studio TV Auto-Apply \u0026 Book/Report Studio BETA)",
+    "installer_name":  "RMD-Setup.exe",
+    "release_date":  "2026-12-08",
+    "changelog":  [
+                      "Ra mắt Color Studio chuẩn đồ họa \u0026 giải trí: cân màu LUT 16-bit trực tiếp, xuất/cài file .ICC an toàn không đơ Windows, 8 cấu hình chuẩn (sRGB, CMYK, Vivid, Game FPS, RPG, Cinema, Ban đêm), Cân tự động bằng Camera và Kết nối Smart TV (phát mẫu 4K qua Wi-Fi + Tự động áp màu trực tiếp lên LG webOS / Android TV / HDMI \u0026 Win+K).",
+                      "Ra mắt Trung tâm Dọn dẹp \u0026 Quét máy: dọn rác hệ thống \u0026 RAM, tìm tệp lớn, kiểm tra Bảo mật/Crack/Cổng mạng ẩn, dọn rác dự án Dev, đọc S.M.A.R.T. \u0026 NVMe chuẩn Win32 (Nhiệt độ, TBW, tuổi thọ) + giám sát tiến trình ghi đĩa (100% chỉ đọc an toàn).",
+                      "Ra mắt Báo cáo \u0026 Tiểu luận Studio (BETA): nhập/xuất .docx chuẩn học thuật, kiểm tra \u0026 đồng bộ mục lục tự động, rà lỗi chính tả VN/EN và xem trước khổ giấy A4.",
+                      "Nâng cấp Book Studio (BETA): Quét lật trang siêu tốc trên điện thoại với khung chuẩn tỷ lệ sách thật (object-fit: contain), trình đọc sách di động kiểu Kindle, 5 nhóm ký tự đặc biệt văn học/tiểu thuyết/toán học, tách dòng dài thông minh cho VietOCR giúp hết cụt chữ cuối dòng và Đối chiếu ảnh gốc AI."
+                  ],
+    "roadmap":  [
+                    "v1.3.2: Color Studio + Smart TV Auto-Apply, System Cleaner + NVMe S.M.A.R.T., Report Studio (BETA) \u0026 Book Studio (BETA)",
+                    "v1.3.5: Màn hình ảo động (Virtual Display) khớp độ phân giải thiết bị khách \u0026 Adaptive Bitrate thông minh",
+                    "v1.4.0: Đồng bộ danh bạ thiết bị E2EE \u0026 tối ưu ứng dụng di động"
+                ],
+    "build_code":  13201,
+    "sha256":  "1458f96e778d44a144fb8867bf30f69f3f329530010aace1e5dd517593d254b2"
 }

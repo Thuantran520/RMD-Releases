@@ -1,20 +1,19 @@
-﻿{
-    "version":  "1.3.3",
+{
+    "version":  "1.3.4",
     "download_url":  "https://github.com/Thuantran520/RMD-Releases/raw/main/RMD-Setup.exe",
-    "name":  "RMD Remote Desktop v1.3.3 (Build #13301 - Chỉnh khung trực tiếp trên màn hình, Fast-Probe 75ms, OCR Win11 chuẩn tên riêng, Quest HUD \u0026 Icon nút tay cầm/chuột)",
+    "name":  "RMD Remote Desktop v1.3.4 (Build #13401 - Tailscale 1-Click Auto-Install, Smart Adaptive Bitrate, Dynamic Resolution Match, Video FEC RS v2 \u0026 CAS Sharpening)",
     "installer_name":  "RMD-Setup.exe",
-    "release_date":  "2026-12-15",
+    "release_date":  "2026-12-16",
     "changelog":  [
-                      "Chỉnh khung quét trực tiếp ngay trên màn hình game (nút Chỉnh khung trên thanh nổi hoặc Alt+Shift+R) không cần mở cửa sổ chính.",
-                      "Tăng tốc phụ đề chạy chữ (Fast-Probe 75ms), chấm điểm \u0026 chọn bản quét OCR sạch nhất qua nhiều nhịp, hỗ trợ đọc thư/tài liệu 3D nghiêng góc.",
-                      "Nâng cấp OCR Win11 (chống tách tên riêng Hugin/Munin và giữ nguyên từ ghép game), nhận diện icon chuột ([LMB]/[RMB]/[MMB]) \u0026 tay cầm ([R3]/[L1]/[X]).",
-                      "Nâng cấp canh thẳng cột Cài đặt \u0026 2+ lựa chọn, bảo vệ số/thanh trượt khi chỉnh cài đặt, tách biệt Quest khỏi Menu tự động \u0026 ổn định hiện dưới Quest."
+                      "Tối ưu Tailscale 1-pass \u0026 Tự động cài đặt/bật dịch vụ Tailscale ngay trên giao diện Host cho máy chưa có.",
+                      "Smart Adaptive Bitrate (tự điều chỉnh bitrate theo RTT/FPS/decode) \u0026 Dynamic Client Resolution Match (khớp độ phân giải màn hình thiết bị khách và khôi phục 1-click).",
+                      "Bộ lọc làm nét CAS GPU + Bảo vệ nét chữ (Text Clarity) cho Client và dọn gọn Sidebar điều khiển.",
+                      "Lõi chống mất gói Video FEC v2 (Reed-Solomon GF(2^8) 64KB LUT, Multi-Block Interleaving, TTL/NACK) \u0026 gia cố Anti-DoS/Replay (64-bit ReplayWindow + IpRateLimiter)."
                   ],
     "roadmap":  [
-                    "v1.3.3: Dịch thuật theo mục đích, Bộ từ điển thông minh, OCR Win11 \u0026 Chỉnh khung trực tiếp",
-                    "v1.3.5: Màn hình ảo động (Virtual Display) khớp độ phân giải thiết bị khách \u0026 Adaptive Bitrate thông minh",
-                    "v1.4.0: Đồng bộ danh bạ thiết bị E2EE \u0026 tối ưu ứng dụng di động"
+                    "v1.3.4: Tối ưu Tailscale Auto-Install, Adaptive Bitrate, Dynamic Resolution Match, CAS Sharpening \u0026 Video FEC v2",
+                    "v1.4.0: Đồng bộ danh bạ thiết bị E2EE, tích hợp RMVF End-to-End vào Tauri Client \u0026 tối ưu di động"
                 ],
-    "build_code":  13301,
-    "sha256":  "b5a77bb44fa6bb11f12ef129db395a16e4df5467a81556793416b60b64b139dd"
+    "build_code":  13401,
+    "sha256":  "6e1e60d20a264c36483b27db99b24e6dcfca9777e462b3b936a2390a0ce4ff5e"
 }

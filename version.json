@@ -1,27 +1,26 @@
-{
-    "version":  "1.4.0",
+﻿{
+    "version":  "1.4.1",
     "download_url":  "https://github.com/Thuantran520/RMD-Releases/raw/main/RMD-Setup.exe",
-    "name":  "RMD Remote Desktop v1.4.0 (Build #14001 - WebGPU Zero-Copy WGSL CAS, WebGL2 CAS, Video FEC RS v2 + JitterBuffer, Anti-DoS/Replay \u0026 Tailscale Auto-Install)",
+    "name":  "RMD Remote Desktop v1.4.1 (Build #14101 - Tailscale Ultra-Light Probe \u0026 MTU 1180, 256-bit ReplayWindow, Adaptive Link/Keyframe FEC + JitterBuffer, Anti-Ringing WebGPU/WebGL2 CAS)",
     "installer_name":  "RMD-Setup.exe",
     "release_date":  "2026-12-16",
     "changelog":  [
-                      "WebGPU Zero-Copy (importExternalTexture + WGSL FidelityFX CAS Shader) \u0026 WebGL2 GPU CAS Fallback giúp hình ảnh, chữ viết sắc nét, tách biệt GPU mượt mà trong WebView2.",
-                      "Chống nhấp nháy, giật lag \u0026 xé hình: đồng bộ Vsync requestAnimationFrame, chống nhảy dải ảnh cũ (Stale-Strip Guard) và VideoJitterBuffer chống nháy ngược khung hình.",
-                      "Lõi bảo vệ gói Video FEC v2 (Reed-Solomon GF(2^8) 64KB LUT, Multi-Block Interleaving cho Keyframe lớn, TTL/NACK) \u0026 Gia cố Anti-DoS/DDoS/Replay (64-bit ReplayWindow + IpRateLimiter).",
-                      "Tối ưu Tailscale 1-pass \u0026 Tự động cài đặt/bật dịch vụ Tailscale cho máy chưa có, Smart Adaptive Bitrate và Dynamic Client Resolution Match."
+                      "Tailscale siêu nhẹ \u0026 tối ưu chất lượng: cache trạng thái 4s TTL (0ms khi polling), phân loại peer Direct UDP vs DERP Relay và tự động chọn MTU chunk 1180 bytes tránh phân mảnh WireGuard.",
+                      "Nâng cấp bảo vệ gói \u0026 sắp xếp gói: ReplayWindow 256-bit O(1) chịu burst đa block, FEC thích ứng theo loại khung hình (+8% cho Keyframe) và VideoJitterBuffer tự điều chỉnh reorder_wait (4-24ms) + Keyframe Fast-Path.",
+                      "Nâng cấp Renderer WebGPU \u0026 WebGL2 CAS: thêm lọc chống viền sáng (anti-ringing) cho chữ 1px sắc nét, fallback low-power adapter và tự phục hồi khi mất GPU device."
                   ],
     "roadmap":  [
-                    "v1.4.0: WebGPU Zero-Copy CAS, Video FEC RS v2 + JitterBuffer, Anti-DoS/Replay \u0026 Tailscale Auto-Install",
+                    "v1.4.1: Tailscale Ultra-Light + MTU 1180, 256-bit ReplayWindow, Keyframe Fast-Path JitterBuffer \u0026 Anti-Ringing CAS",
                     "v1.4.5: Tích hợp RMVF End-to-End cho Client Proxy \u0026 tối ưu ứng dụng di động"
                 ],
-    "build_code":  14001,
-    "sha256":  "bc6a5d5103c0887656f4e36f80273392b2aa7fe2b7b2e18264cf2a3be4addd24",
+    "build_code":  14101,
     "advanced_update":  {
-                            "version":  "1.4.0-pro",
-                            "build_code":  14001,
+                            "version":  "1.4.1-pro",
+                            "build_code":  14101,
                             "requires_passphrase":  true,
                             "update_auth_salt":  "c11d526766a6c6599f6b58d136b19989",
                             "update_auth_hash":  "c8b664546da5a9e290d9e6689a7d0f1fb6be508a4b7be30fd9970cc61f7aa172",
                             "encrypted_download_url":  "85595a16980982e7311a7358:23743ac5930078588eba47035d7b3bb5c51b8687aa4b27dd73d36d6b652db2da61a9967d90c1bd9842e1458c436ff7f6f0360585833805169730e225eb6e55c8b84e7588bcbce6bb8c1f293db4f70297f58a9e"
-                        }
+                        },
+    "sha256":  "66a81a576368cc23e60e3e86cc7c2929a7cf5fc710fa3eb38fe3e609cb43f823"
 }

@@ -1,4 +1,4 @@
-﻿{
+{
     "version":  "1.4.0",
     "download_url":  "https://github.com/Thuantran520/RMD-Releases/raw/main/RMD-Setup.exe",
     "name":  "RMD Remote Desktop v1.4.0 (Build #14001 - WebGPU Zero-Copy WGSL CAS, WebGL2 CAS, Video FEC RS v2 + JitterBuffer, Anti-DoS/Replay \u0026 Tailscale Auto-Install)",
@@ -15,5 +15,13 @@
                     "v1.4.5: Tích hợp RMVF End-to-End cho Client Proxy \u0026 tối ưu ứng dụng di động"
                 ],
     "build_code":  14001,
-    "sha256":  "3ed250d0a37e90b968dd31ccb59dabe7cb28fb3a045613a256c4ff8e8bb63cfe"
+    "sha256":  "bc6a5d5103c0887656f4e36f80273392b2aa7fe2b7b2e18264cf2a3be4addd24",
+    "advanced_update":  {
+                            "version":  "1.4.0-pro",
+                            "build_code":  14001,
+                            "requires_passphrase":  true,
+                            "update_auth_salt":  "c11d526766a6c6599f6b58d136b19989",
+                            "update_auth_hash":  "c8b664546da5a9e290d9e6689a7d0f1fb6be508a4b7be30fd9970cc61f7aa172",
+                            "encrypted_download_url":  "85595a16980982e7311a7358:23743ac5930078588eba47035d7b3bb5c51b8687aa4b27dd73d36d6b652db2da61a9967d90c1bd9842e1458c436ff7f6f0360585833805169730e225eb6e55c8b84e7588bcbce6bb8c1f293db4f70297f58a9e"
+                        }
 }
